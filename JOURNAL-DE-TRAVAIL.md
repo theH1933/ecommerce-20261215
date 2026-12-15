@@ -10,19 +10,19 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | 19 A|
+| Date du TD | 15-12-2026 |
+| Dépôt Git (URL) | https://github.com/theH1933/ecommerce-20261215.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/theH1933/ecommerce-20261215.git |
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | ANDRIATAHINA | Fiderana Ny Avo Josephson Rajaonasivony | 5005 | josephsonfiderana@gmail.com | ny-avo-020407 josephsonfiderana@gmail.com|
+| 2 | RABEARISOA | Querido Alejandrino Hans | 4995 |hansrabearisoa@gmail.com | theH1933 hansrabearisoa@gmail.com |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | 1 | 2| en cours | |
 | 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
