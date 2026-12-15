@@ -36,12 +36,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | 1 | 2| en cours | un_1|
 | 1 | Table `categorie`, menu issu de la base | 2 | | terminé | 3. Etape 1|
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| 2 | Table `produit`, liste des produits d'une catégorie | 2 | | non fait | |
+| 3 | Fiche produit | 2 | | non fait| |
+| 4 | Backoffice : ajout et liste | 1| | non fait | |
+| 5 | Backoffice : modification | 1 | | non fait | |
+| 6 | Backoffice : suppression, photos multiples | | | non fait | |
+| 7 | CRUD catégorie, validations | | |non fait | |
 
 ---
 
@@ -66,26 +66,26 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
+- **Date et heure :** 14/12/2026 16h29
+- **Auteur :** Hans RABEARISOA
 - **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Étape concernée :** Aucune
+- **Objectif visé :** Modification rapide d'une structure defectueuse
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+Minimise la structure a partir de index.php pour pour eviter l'utilisation de app\config app\Controllers et de tout autre fichier non explicitement demande par le pdf
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> Code complementaire pour index.php afin de ne pas utiliser l'ancienne structure avec des config et controller
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
+- **Modifications faites par l'étudiant et raison :** index.php, minisation de la structure
+- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code) teste dans le navigateur
 - **Fichier(s) et commit concernés :**
 - **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
 
