@@ -1,14 +1,17 @@
 <?php
-    require __DIR__. '/../vendor/autoload.php';
 
-    Flight::set('filght.view.path', __DIR__ . '/../app/views');
-    Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], function
-    ($pdo) {
+require __DIR__ . '/../vendor/autoload.php';
+$config = require __DIR__ . '/../app/config/config.php';
+
+Flight::set('flight.debug', true);
+
+Flight::register('db', PDO::class, [$config['db_dsn']], function (PDO $pdo) {
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
     $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
-    });
-    Flight::route('/', function () {
-    Flight::render('home', ['titre' => 'Accueil']);
-    });
-    Flight::start();
+    $pdo->exec('PRAGMA foreign_keys = ON');
+});
+Flight::set('flight.views.path', $config['views_path']);
 
+require __DIR__ . '/../app/config/routes.php';
+
+Flight::start();
